@@ -27,3 +27,6 @@ Abra el Panel de Control. (Haga clic aquí para ver cómo abrir el Panel de Cont
 Haga clic en Programas.
 Haga clic en Programas y Características.
 Si Java x o Java x Update x está en Programas y Características, Java Runtime Environment está instalado. También puede comprobar la versión del mismo. *x representa la versión.
+
+
+Por lo menos en windows 10, en panel de control hay un link exclusivo para java..  actualizaciones automáticas.. etc
