@@ -1,18 +1,11 @@
-Welcome to the users wiki!
 # Procedimiento Pruebas
 
-This folder is primarily a container for the top-level pieces of the application.
-While you can remove some files and folders that this application does not use,
-be sure to read below before deciding what can be deleted and what needs to be
-kept in source control.
+## Lista de Chequeo Inicial
 
-The following files are all needed to build and load the application.
-
- - `"app.json"` - The application descriptor which controls how the application is
-   built and loaded.
- - `"app.js"` - The file that launches the application. This is primarily used to
+ - `maven` - Manejo de dependencias. consola -> [mvn -v|mvn -version]
+ - `Eclipse` - IDE.  . This is primarily used to
    launch an instance of the `MyApp.Application` class.
- - `"index.html"` - The default web page for this application. This can be customized
+ - `Eclipse-maven-plugin` - The default web page for this application. This can be customized
    in `"app.json"`.
  - `"build.xml"` - The entry point for Sencha Cmd to access the generated build
    script. This file is a place where you can hook into these processes and tune
@@ -44,3 +37,28 @@ Applications that target a single toolkit will have the following structure.
         controller/     # Global / application-level controllers
 
     overrides/          # JavaScript code that is automatically required
+
+## Comandos consola
+
+### Maven
+
+`mvd -version`
+
+`mvd clean`
+
+`mvd install`
+
+`mvn clean install`
+
+`eclipse:eclipse`
+
+## Eclipse IDE
+
+`Refresh -> F5`:
+
+
+## Siglas
+
+`IDE`: Integrated Development Environment.
+
+
