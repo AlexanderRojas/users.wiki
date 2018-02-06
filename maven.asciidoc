@@ -3,3 +3,6 @@
 3-Crea una variable de entorno M2_HOME con la ruta de maven C:\maven
 agragar también?  otra variable de entrorno M2_HOME  ----  C:\maven
 4-Verificar mvn -v desde cmd o git bash
+
+
+http://gustavopeiretti.com/instalar-maven-en-windows/
