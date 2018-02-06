@@ -116,6 +116,31 @@ There are more then 1000 archetype are available in Maven, when ever you select 
 
 630 is by default and basically for : remote -> org.apache.maven.archetypes:maven-archetype-quickstart
 
+al final:
+
+[INFO] ----------------------------------------------------------------------------
+[INFO] Using following parameters for creating project from Archetype: speed-layer-flights-archetype:1.0.0
+[INFO] ----------------------------------------------------------------------------
+[INFO] Parameter: groupId, Value: full.training
+[INFO] Parameter: artifactId, Value: test.training
+[INFO] Parameter: version, Value: 1.0-alpha-1
+[INFO] Parameter: package, Value: full.training
+[INFO] Parameter: packageInPathFormat, Value: full/training
+[INFO] Parameter: package, Value: full.training
+[INFO] Parameter: version, Value: 1.0-alpha-1
+[INFO] Parameter: groupId, Value: full.training
+[INFO] Parameter: artifactId, Value: test.training
+[INFO] Project created from Archetype in dir: C:\AAOD7.2.0\workspace\test.training
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 01:14 min
+[INFO] Finished at: 2018-02-06T10:04:56-05:00
+[INFO] Final Memory: 15M/171M
+[INFO] ------------------------------------------------------------------------
+
+
+
    
 
 
