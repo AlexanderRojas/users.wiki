@@ -3,6 +3,6 @@ eclipse ---> menu ---> help --->instalar software
 
 
 http://download.eclipse.org/windowbuilder/WB/integration/4.4/
-Maven  --->  http://www.eclipse.org/m2e/
+Maven  --->  http://www.eclipse.org/m2e/   con este link  ---> http://download.eclipse.org/technology/m2e/releases
 testNG  -->  http://beust.com/eclipse
 
