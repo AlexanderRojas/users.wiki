@@ -2,6 +2,8 @@
 
 ## Lista de Chequeo Inicial
 
+- `JDK` - 
+
 - `maven` - Manejo de dependencias. consola -> [mvn -v|mvn -version] 
 https://maven.apache.org/
 https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
