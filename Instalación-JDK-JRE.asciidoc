@@ -5,3 +5,8 @@ en C:\Program Files (x86)\Java y también en C:\Program Files\Java
 La carpeta Archivos de programa, está destinada a programas de 64 bits y la carpeta Archivos de programa (x86) se dedica a programas de 32 bits. Esta forma de nombrar a las carpetas de 32 bits y 64 bits está soportada por todas las versiones de Windows de 64 bits en el mercado.
 
 Yo soy 66 bits
+
+Cuando se instala jdk 9 (bajar el ejecutable y correrlo) se crean una carpeta java con dos carpetas (jdk y jre) en 
+C:\Program Files\Java\jdk-9.0.4
+C:\Program Files\Java\jre-9.0.4
+
