@@ -1,1 +1,122 @@
-dfsgdf
+mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-app -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+
+https://maven.apache.org/archetype/maven-archetype-plugin/generate-mojo.html
+
+DarchetypeArtifactId=maven-archetype-quickstart  es como la plantilla que se va a utilizar.. en este caso crea las carpetas de src y de test
+
+Cambiar nombre de empresa y proyecto
+Se crea dentro del workspace del editor, en este caso eclipse, 
+
+ojo es create o generate ???
+
+mvn archetype:create -DgroupId="full.training" -DartifactId="test.training" -Dversion="0.0.1"   No funcionó
+
+FULL workspace -> mvn archetype:create -DgroupId="full.training" -DartifactId="test.training" -Dversion="0.0.1"
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 1.725 s
+[INFO] Finished at: 2018-02-06T09:34:41-05:00
+[INFO] Final Memory: 6M/119M
+[INFO] ------------------------------------------------------------------------
+[ERROR] Could not find goal 'create' in plugin org.apache.maven.plugins:maven-archetype-plugin:3.0.1 among available goals crawl, create-from-project, generate, help, integration-test, jar, update-local-catalog -> [Help 1]
+[ERROR]
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR]
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoNotFoundException
+
+con generate sí funcionó
+FULL workspace -> mvn archetype:generate -DgroupId="full.training" -DartifactId="test.training" -Dversion="0.0.1"
+[INFO] Scanning for projects...
+[INFO]
+[INFO] ------------------------------------------------------------------------
+[INFO] Building Maven Stub Project (No POM) 1
+[INFO] ------------------------------------------------------------------------
+[INFO]
+[INFO] >>> maven-archetype-plugin:3.0.1:generate (default-cli) > generate-sources @ standalone-pom >>>
+[INFO]
+[INFO] <<< maven-archetype-plugin:3.0.1:generate (default-cli) < generate-sources @ standalone-pom <<<
+[INFO]
+[INFO]
+[INFO] --- maven-archetype-plugin:3.0.1:generate (default-cli) @ standalone-pom ---
+[INFO] Generating project in Interactive mode
+[INFO] No archetype defined. Using maven-archetype-quickstart (org.apache.maven.archetypes:maven-archetype-quickstart:1.0)
+Choose archetype:
+1: remote -> am.ik.archetype:maven-reactjs-blank-archetype (Blank Project for React.js)
+2: remote -> am.ik.archetype:msgpack-rpc-jersey-blank-archetype (Blank Project for Spring Boot + Jersey)
+.
+.
+.
+pregunta esto:
+Choose a number or apply filter (format: [groupId:]artifactId, case sensitive contains): 1122:
+
+Pregunta:
+
+Choose org.apache.maven.archetypes:maven-archetype-quickstart version:
+1: 1.0-alpha-1
+2: 1.0-alpha-2
+3: 1.0-alpha-3
+4: 1.0-alpha-4
+5: 1.0
+6: 1.1
+NO cogió la opción 1 ... 1.0-alpha-1  sino que dejó la de defecto  6:1.1
+
+siguió preguntando..
+[INFO] Using property: groupId = full.training
+[INFO] Using property: artifactId = test.training
+[INFO] Using property: version = 0.0.1
+[INFO] Using property: package = full.training
+Confirm properties configuration:
+groupId: full.training
+artifactId: test.training
+version: 0.0.1
+package: full.training
+ Y: : y
+[INFO] ----------------------------------------------------------------------------
+[INFO] Using following parameters for creating project from Old (1.x) Archetype: maven-archetype-quickstart:1.0-alpha-1
+[INFO] ----------------------------------------------------------------------------
+[INFO] Parameter: basedir, Value: C:\AAOD7.2.0\workspace
+[INFO] Parameter: package, Value: full.training
+[INFO] Parameter: groupId, Value: full.training
+[INFO] Parameter: artifactId, Value: test.training
+[INFO] Parameter: packageName, Value: full.training
+[INFO] Parameter: version, Value: 0.0.1
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 10:00 min
+[INFO] Finished at: 2018-02-06T09:45:51-05:00
+[INFO] Final Memory: 15M/140M
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-archetype-plugin:3.0.1:generate (default-cli) on project standalone-pom: Error reading POM -> [Help 1]
+[ERROR]
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR]
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+FULL workspace ->
+ volví a ejecutar el comando ...   poniendo : 1.0-alpha-1
+
+mvn archetype:generate -DgroupId="full.training" -DartifactId="test.training" -Dversion="1.0-alpha-1"
+
+
+y 
+Choose a number or apply filter (format: [groupId:]artifactId, case sensitive co
+ntains): 1122:  630 
+
+ommand mvn archetype:generate:
+
+Generates a new project from an archetype, or updates the actual project if using a partial archetype. If the project is fully generated, it is generated in a directory corresponding to its artifactId. If the project is updated with a partial archetype, it is done in the current directory.
+
+There are more then 1000 archetype are available in Maven, when ever you select any one of them it will generate and sample Maven project for you, which will include the dependencies in pom.xml by default.
+
+630 is by default and basically for : remote -> org.apache.maven.archetypes:maven-archetype-quickstart
+
+   
+
+
+
