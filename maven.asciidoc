@@ -1,0 +1,5 @@
+1-Descargar maven https://maven.apache.org/download.cgi
+2-Agregar carpeta \bin al path abajo en de sistema
+3-Crea una variable de entorno M2_HOME con la ruta de maven C:\maven
+agragar también?  otra variable de entrorno M2_HOME  ----  C:\maven
+4-Verificar mvn -v desde cmd o git bash
