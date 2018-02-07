@@ -11,15 +11,15 @@ fue agregar la versión del compilador---
 agregar las dependencias.
 
 selenium  --->  http://www.seleniumhq.org/download/maven.jsp
+
+testNG -------->  http://testng.org/doc/maven.html
+
  
 <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
         <artifactId>selenium-java</artifactId>
         <version>3.9.0</version>
 </dependency> 
-
-testNG -------->  http://testng.org/doc/maven.html
-
 <dependency>
   <groupId>org.testng</groupId>
   <artifactId>testng</artifactId>
