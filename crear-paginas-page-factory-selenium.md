@@ -1,0 +1,1 @@
+cada página una clase
