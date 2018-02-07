@@ -89,6 +89,41 @@ Propiedades: Elementos de la página
 
 Problem Ocurred 'Updating indexes' has encountered a problem.  An internal error during. "Updating indexes".
 
+----------------
+FULL workspace -> mvn eclipse:eclipse
+[INFO] Scanning for projects...
+[INFO]
+[INFO] ------------------------------------------------------------------------
+[INFO] Building Maven Stub Project (No POM) 1
+[INFO] ------------------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 0.563 s
+[INFO] Finished at: 2018-02-07T11:29:47-05:00
+[INFO] Final Memory: 11M/38M
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-eclipse-plugin:2.10:eclipse (default-cli): Goal requires a project to execute but there is no POM in this directory (C:\avaya\AAOD7.2.0\workspace). Please verify you invoked Maven from the correct directory. -> [Help 1]
+[ERROR]
+
+
+SE SOLUCIONÓ  ICLUYENDO ESTO EN EL POM:
+
+<url>http://maven.apache.org</url>
+  <properties>
+    <maven.compiler.source>1.6</maven.compiler.source>
+    <maven.compiler.target>1.6</maven.compiler.target>
+  </properties>
+  <dependencies>
+--------------
+
+en la generación del proyecto con maven  hubo otro error ...
+
+donde no encontraba el jdk...   se solucionó entrando en  menu
+pero extrañamente (para mí)  se solucinó  en eclipse   menu- window - preferences -  Java  --installed JRE  y se selecciona un JDK  NO jre
+
+
+
 
 
 
