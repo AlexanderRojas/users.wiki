@@ -101,7 +101,7 @@ package: full.training
 FULL workspace ->
  volví a ejecutar el comando ...   poniendo : 1.0-alpha-1
 
-mvn archetype:generate -DgroupId="full.training" -DartifactId="test.training" -Dversion="1.0-alpha-1"
+mvn archetype:generate -DgroupId="full.training" -DarchetypeArtifactId=maven-archetype-quickstart -DartifactId="test.training" -Dversion="1.0-alpha-1"
 
 
 y 
