@@ -1,4 +1,46 @@
+Documentación: https://maven.apache.org/archetype/maven-archetype-plugin/generate-mojo.html
+
+FULL workspace ->mvn archetype:generate -DgroupId=com.full -DartifactId=training -DarchetypeArtifactId=maven-archetype-quickstart
+FULL workspace ->cd training
+FULL training ->mvn install
+
+Sale el siguiente error:
+
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR :
+[INFO] -------------------------------------------------------------
+[ERROR] Source option 1.5 is no longer supported. Use 1.6 or later.
+[ERROR] Target option 1.5 is no longer supported. Use 1.6 or later.
+[INFO] 2 errors
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 1.680 s
+[INFO] Finished at: 2018-02-07T13:03:37-05:00
+[INFO] Final Memory: 10M/34M
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.1:compile (default-compile) on project training: Compilation failure: Compilation failure:
+[ERROR] Source option 1.5 is no longer supported. Use 1.6 or later.
+[ERROR] Target option 1.5 is no longer supported. Use 1.6 or later.
+[ERROR] -> [Help 1]
+---------------
+
+Modificar el pom.xml agregando:
+
+<properties>
+    <maven.compiler.source>1.6</maven.compiler.source>
+    <maven.compiler.target>1.6</maven.compiler.target>
+</properties>
+
+El error se debe a que JDK9 No soporta la versión 1.5 del compilador maven. La práxima vez intentar en la linea de comando generate poner la version 1.6
+
+volver a intentar
+FULL training -> mvn clean install
+
 mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-app -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+
+
 
 https://maven.apache.org/archetype/maven-archetype-plugin/generate-mojo.html
 
