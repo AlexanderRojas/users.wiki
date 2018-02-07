@@ -67,7 +67,7 @@ Propiedades: Elementos de la página
 
 `mvd install`
 
-`mvn clean install`
+`mvn clean install`   Instala las dependencias, por ejemplo para después de poner las dependecias de selenium y testNG
 
 `eclipse:eclipse`
 
