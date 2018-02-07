@@ -38,6 +38,12 @@ El error se debe a que JDK9 No soporta la versión 1.5 del compilador maven. La 
 volver a intentar
 FULL training -> mvn clean install
 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+
+
+
 mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-app -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
 
