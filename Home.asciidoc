@@ -80,6 +80,9 @@ Propiedades: Elementos de la página
 
 `Refresh -> F5`:
 
+`CTRL+SHIFT+F`: Se organiza el código, por lo menos en el pom.xml
+
+
 
 ## Siglas
 
