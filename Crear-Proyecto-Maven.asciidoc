@@ -42,7 +42,7 @@ FULL training -> mvn clean install
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
 
-ttps://github.com/AlexanderRojas/users/wiki/modificar-el-pom.xml[Modificar el pom.xls]
+Modificar el pom.xml[ttps://github.com/AlexanderRojas/users/wiki/modificar-el-pom.xml]
 
 mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-app -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
