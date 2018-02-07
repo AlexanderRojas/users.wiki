@@ -44,6 +44,20 @@ FULL training -> mvn clean install
 
 Modificar el pom.xml[ttps://github.com/AlexanderRojas/users/wiki/modificar-el-pom.xml]
 
+Refresh F5
+
+Volver a la consola maven
+
+FULL training -> mvn eclipse:eclipse
+
+FULL training -> mvn clean install
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+
+
+El proyecto queda listo para editarlo. Ya tiene todas las dependencias instaladas.
+
 mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-app -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
 
