@@ -1,4 +1,8 @@
-Documentación: https://maven.apache.org/archetype/maven-archetype-plugin/generate-mojo.html
+Create es decrecated
+
+
+https://maven.apache.org/archetype/maven-archetype-plugin/examples/generate-batch.html
+
 
 FULL workspace ->mvn archetype:generate -DgroupId=com.full -DartifactId=training -DarchetypeArtifactId=maven-archetype-quickstart
 FULL workspace ->cd training
